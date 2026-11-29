@@ -20,5 +20,6 @@
   ],
   "url": "https://github.com/beyondfandome/crown-overview-tools",
   "manifest": "https://raw.githubusercontent.com/beyondfandome/crown-overview-tools/main/module.json",
-  "socket": true
+  "socket": true,
+  "download": "https://github.com/beyondfandome/crown-overview-tools/releases/download/v1.2.44/crown-overview-tools-v1.2.44.zip"
 }
