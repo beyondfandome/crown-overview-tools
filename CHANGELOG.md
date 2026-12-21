@@ -1,3 +1,6 @@
+## v1.3.16 — Winter fish trade
+- GM unlock macro for Fish & Aquatic Resources winter Food. See PATCH_NOTES_v1.3.16.md.
+
 ## v1.3.15 — Winter provisioning and army starvation
 - Manual, capped granary payments; per-province famine penalties; end-round military upkeep and food attrition. See PATCH_NOTES_v1.3.15.md.
 
