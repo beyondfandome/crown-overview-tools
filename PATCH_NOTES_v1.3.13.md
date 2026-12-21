@@ -1,0 +1,13 @@
+# Crown Overview Tools 1.3.13 — Shared Command
+
+- Assign multiple armies to one commander through Military Control > Transfer / Split / Command > Assign / Change Commander. The commander must be present and eligible. Same-House armies, and mercenary companies belonging to the same employer, can share a commander. Splitting still requires a free, different commander.
+- GM-spawned mercenary companies are separate stacks by default, including when the receiving general already commands a regular host. Existing mercenary stacks retain their identities and cohorts. Normal musters reinforce regular hosts, never a dedicated mercenary company; the existing Martial × 250 muster limit is checked against all assigned standing troops.
+- A siege automatically includes the initiating command's standing, unembarked armies physically present in the target province. Manpower, equipment and assault quality are combined; one siege roll, one Main Action per distinct commander, and existing casualty allocation across the participating stacks. A zero-standing, remote or embarked army cannot contribute. Locked or already-committed local groups cannot siege again.
+- A joint-siege pledge now pledges the whole eligible local command, and selecting optional allied support includes that command only if every participating allied stack has consented. Siege preview displays the initiating group's actual combined troops and equipment.
+- Ordinary strategic path movement moves co-located following stacks and commander together whichever attached token is selected. Uses the lowest army movement allowance and greatest movement already spent; checks every participating stack's locks and encounters. Detached, distant and embarked armies do not automatically travel with the formation.
+- Raids use the co-located command's total standing troops and cavalry composition and mark every participating stack as having raided. Existing loot, population and action rules retained.
+- Commander overview lists total forces and individual stack breakdowns. Tactical battle import, separate upkeep, cohorts, casualty recovery and naval transport remain per army/company. Special fallback/retreat and disembarkation orders remain individually handled.
+- No winter or casualty-balance changes.
+
+## Tests
+JavaScript syntax and full module load; mocked ordinary/mercenary command groups, remote and embarked exclusion, zero-standing exclusion, combined movement allowance, assignment eligibility, one siege roll, one commander Main Action, distributed 5% siege losses, stale group rejection and duplicate siege rejection. Prior 1.3.12 regression checks pass. Live Foundry and multiplayer UI testing remains required.

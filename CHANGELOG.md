@@ -1,3 +1,33 @@
+## v1.3.15 — Winter provisioning and army starvation
+- Manual, capped granary payments; per-province famine penalties; end-round military upkeep and food attrition. See PATCH_NOTES_v1.3.15.md.
+
+## v1.3.14 — Fight Club NPCs & house imports
+- Two editable scratch fighters and safe GM roster import macros. See PATCH_NOTES_v1.3.14.md.
+
+## v1.3.13 — Shared Command
+- Multiple separate army stacks under one commander, including dedicated mercenary companies; shared local sieges, raids and formation movement. See PATCH_NOTES_v1.3.13.md.
+
+## v1.3.12 — Consistency and integrity audit
+- Reconciled standing troop counts, cohort accounting, building activation and recovery; protected granary and round advancement from stale/overlapping local actions. See PATCH_NOTES_v1.3.12.md.
+
+## v1.3.11 — The Long Winter
+- GM-controlled extended Winter calendar, double army Food upkeep, +5 Siege DC, +2 territorial diplomacy resistance, and triple granary provisions.
+
+## v1.3.10 — Market Forces and Toolbar Cleanup
+- Automatic winter trade Food restrictions, separate editable Food/Gold fields, and removal of two province-maintenance toolbar buttons.
+
+## v1.3.9 — Battle Recovery
+- GM military battle-casualty review with editable individual recovery rolls, regrouping, a stacked Sept bonus, and delayed cohort-preserving recovery at round advance.
+
+## 1.3.8
+- Seasonal harvest and build-menu descriptors. See PATCH_NOTES_v1.3.8.md.
+
+## 1.3.7
+- Market Forces editor: individual Food/Gold inputs, multi-season draft, and zero multiplier fix.
+
+## 1.3.6
+- School training stat synchronization, verification and manual audit/repair.
+
 ## 1.2.17
 - Fixed Main Actions submenu dialog compatibility; preserved v1.2.16 fixes.
 
